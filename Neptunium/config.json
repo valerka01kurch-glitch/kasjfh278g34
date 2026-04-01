@@ -1,0 +1,10 @@
+﻿{
+  "connectionStrings": {
+    "neptuniumDb": "server=localhost;user id=timezero;database=timezero;pwd=timezero;"
+  },
+  "serverSettings": {
+    "maxSimultaneousConnections": 100,
+    "gameServer": "localhost",
+    "chatServer": "localhost"
+  }
+}
